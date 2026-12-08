@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>受保護的網頁預覽</title>
+<link rel="stylesheet" href="gate.css">
+<script src="gate.js" defer></script>
+</head>
+<body>
+<main id="login-panel" class="login-panel">
+  <div class="login-card">
+    <p class="eyebrow">PRIVATE PREVIEW</p>
+    <h1>受保護的網頁預覽<span>。</span></h1>
+    <p>請輸入分享者提供的密碼，閱讀完整內容。</p>
+    <form id="login-form">
+      <label for="password">預覽密碼</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required autofocus>
+      <label class="password-toggle"><input id="show-password" type="checkbox">顯示密碼</label>
+      <button id="unlock" type="submit">開啟預覽 →</button>
+      <p id="login-status" class="login-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="privacy-note">內容以加密方式儲存。關閉此分頁後，再次開啟需要重新輸入密碼。</p>
+  </div>
+</main>
+<header id="session-bar" class="session-bar" hidden><span>受保護的預覽</span><button id="logout" type="button">登出</button></header>
+<iframe id="preview-frame" title="受保護的網頁內容" referrerpolicy="no-referrer" hidden></iframe>
+</body>
+</html>
